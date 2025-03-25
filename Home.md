@@ -31,3 +31,9 @@ social benefit, or real-world use)
 • How stakeholder and/or tutor feedback was actioned in the sprint
 • Communication history (e.g. Teams channels, issue comments, shared document)
 
+
+Wiki
+You can use it to introduce your product and document key features/deliverables
+You might also use it to document any relevant technical or planning activities
+
+
