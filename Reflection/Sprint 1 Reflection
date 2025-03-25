@@ -1,0 +1,23 @@
+# Sprint One Retrospective
+
+Sprint period: 4 Mar 2025 - 25 Mar 2025
+
+## ✅ What Went Well
+
+- Branch Management & Development Flow: The team effectively used branches for feature development, enabling smooth integration and reducing conflicts.
+- Pull Request Reviews: PR reviews were handled promptly and collaboratively, maintaining code quality and shared understanding.
+
+## 🤔 What Could Be Improved
+
+- Communication with Client: Communication between the team and the client was inefficient, leading to delays in clarifications and feedback loops.
+- Sprint Completion: The sprint cycle was not fully completed. Some tasks spilled over, indicating room for better planning or prioritization.
+- Documentation: There was a noticeable lack of documentation for features and decisions, which may hinder knowledge transfer and onboarding.
+
+## Action Items
+
+-[ ] Improve Client Communication: Manage client expectations and communication more effectively.
+-[ ] Sprint Planning Enhancements:
+    - Re-evaluate task estimations and capacities.
+    - Consider buffer time for unexpected issues.
+-[ ] Focus on Documentation: Assign documentation tasks alongside development.
+

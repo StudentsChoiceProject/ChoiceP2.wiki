@@ -1,0 +1,15 @@
+# W5 Client Meeting
+
+Date: 18 Mar 2023
+Attendees: All
+
+**Notes**
+
+- Client feature request:
+  - Make university page without uni logo and background pic only if the picture is not available.
+  - Add a new feature: “Helpful Links” to the university page.
+  - Add a new feature: Enable “Add Post button” to post helpful links.
+- Client feedback:
+  - For sorting options, add a new option: “Most Liked” and change the dropdown button border from mustard to red (consistent with the rest).
+- Client suggest to use a new tool for better communicate the progress and feedback: Netlify similar to Ngrok
+- Next meeting date before sprint marking day: 24 Mar 2025
