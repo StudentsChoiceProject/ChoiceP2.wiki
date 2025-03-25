@@ -1,3 +1,24 @@
+### Document Needed
+* Sprint Planning
+  * User Stories
+  * Personas and Scenarios
+* Sprint Review
+  * Feature plan to do
+  * Actual feature developed
+  * Testing of the feature
+  * Screenshots of demo
+  * Client feedback
+  * Next step
+* Meeting Minutes with Client
+* Sprint Retrospective / Reflection
+  * Reflect on sprint progress, team collaboration and how to improved.
+
+### Git Practice
+The main branch for P2 is `P2-develop`, use feature-based branch
+branch naming: P2-FEAT/BUG-featureName
+link each commits with the corresponding issue number with #.
+
+
 1. Planning
 * Sprint goal - Repo Milestone
 * Personas and scenarios - Doc
@@ -30,26 +51,6 @@
 * Evidence of feedback received (e.g. comments, emails, meeting logs) - Client meeting notes
 * How stakeholder and/or tutor feedback was actioned in the sprint
 * Communication history (e.g. Teams channels, issue comments, shared document)
-
-Document Needed 
-* Sprint Planning
-  * User Stories
-  * Personas and Scenarios
-* Sprint Review
-  * Feature plan to do
-  * Actual feature developed
-  * Testing of the feature
-  * Screenshots of demo
-  * Client feedback
-  * Next step
-
-* Sprint Retrospective / Reflection
-  * Reflect on sprint progress, team collaboration and how to improved.
-
-Git Practice
-The main branch for P2 is `P2-develop`, use feature-based branch
-branch naming: P2-FEAT/BUG-featureName
-link each commits with the corresponding issue number with #.
 
 
 
