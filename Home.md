@@ -1,39 +1,56 @@
 1. Planning
-• Sprint goal
-• Personas and scenarios
-• User stories 
-• Product backlog (PBIs) or Issue Boards
-• Estimation
-• Prioritization decisions
-• Milestones
-• Risks
-• Velocity tracking
-• Requirements or constraints
+* Sprint goal - Repo Milestone
+* Personas and scenarios - Doc
+* User stories - Doc
+* Product backlog (PBIs) or Issue Boards - Github Project
+* Estimation - Issue Estimate
+* Prioritization decisions - Issue Priority 
+* Milestones
+* Risks - Add an "impact/risk" section in issue or PR description
+* Velocity tracking
+* Requirements or constraints - Include in issue description
 
 2. Execution
-• Commit history, branches, and linked merge request
-• Demo of product, features, or models, if applicable
-• Working outputs: product, prototypes, or components
-• Peer reviews and testing (unit, integration, etc.), if any
-• Noted challenges or blockers
-• Brief summary on project impact (e.g. potential users, 
-social benefit, or real-world use)
-
+* Commit history, branches, and linked merge request
+* Demo of product, features, or models, if applicable
+* Working outputs: product, prototypes, or components
+* Peer reviews and testing (unit, integration, etc.), if any
+* Noted challenges or blockers
+* Brief summary on project impact (e.g. potential users, 
+* social benefit, or real-world use)
 
 3. Review and Reflection
-• Sprint Review summary 
-• Stakeholder feedback and how it was addressed
-• Sprint Retrospective (what went well, what didn’t, actions)
-• Adjustments for next sprint
+* Sprint Review summary - Doc
+* Stakeholder feedback and how it was addressed - Doc
+* Sprint Retrospective (what went well, what didn’t, actions) - Doc
+* Adjustments for next sprint - Doc
+
 4. Stakeholder Engagement
-• Meeting summaries
-• Evidence of feedback received (e.g. comments, emails, meeting logs)
-• How stakeholder and/or tutor feedback was actioned in the sprint
-• Communication history (e.g. Teams channels, issue comments, shared document)
+* Meeting summaries - Doc
+* Evidence of feedback received (e.g. comments, emails, meeting logs) - Client meeting notes
+* How stakeholder and/or tutor feedback was actioned in the sprint
+* Communication history (e.g. Teams channels, issue comments, shared document)
+
+Document Needed 
+* Sprint Planning
+  * User Stories
+  * Personas and Scenarios
+* Sprint Review
+  * Feature plan to do
+  * Actual feature developed
+  * Testing of the feature
+  * Screenshots of demo
+  * Client feedback
+  * Next step
+
+* Sprint Retrospective / Reflection
+  * Reflect on sprint progress, team collaboration and how to improved.
+
+Git Practice
+The main branch for P2 is `P2-develop`, use feature-based branch
+branch naming: P2-FEAT/BUG-featureName
+link each commits with the corresponding issue number with #.
 
 
-Wiki
-You can use it to introduce your product and document key features/deliverables
-You might also use it to document any relevant technical or planning activities
 
 
