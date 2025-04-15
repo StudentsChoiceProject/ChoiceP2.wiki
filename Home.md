@@ -54,7 +54,7 @@ link each commits with the corresponding issue number with #.
 
 
 ## Meeting Minutes
-[Week 7 - Meeting Minutes](https://github.com/StudentsChoiceProject/ChoiceP2/blob/main/User%20Story.md)
+[Week 7 - Meeting Minutes](https://github.com/StudentsChoiceProject/ChoiceP2/blob/main/Meeting%20Minutes/Week%207%20-%20Meeting%20Minutes.md)
 
 
 
