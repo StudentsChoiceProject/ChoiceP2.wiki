@@ -53,6 +53,8 @@ link each commits with the corresponding issue number with #.
 * Communication history (e.g. Teams channels, issue comments, shared document)
 
 
-Meeting Minutes
+## Meeting Minutes
+[Week 7 - Meeting Minutes](https://github.com/StudentsChoiceProject/ChoiceP2/blob/main/User%20Story.md)
+
 
 
