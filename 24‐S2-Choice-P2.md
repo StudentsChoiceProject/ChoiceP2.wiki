@@ -52,7 +52,6 @@ link each commits with the corresponding issue number with #.
 * How stakeholder and/or tutor feedback was actioned in the sprint
 * Communication history (e.g. Teams channels, issue comments, shared document)
 
-
 ## Meeting Minutes
 [Week 7 - Meeting Minutes](https://github.com/StudentsChoiceProject/ChoiceP2/blob/main/Meeting%20Minutes/Week%207%20-%20Meeting%20Minutes.md)
 
