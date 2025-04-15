@@ -53,5 +53,6 @@ link each commits with the corresponding issue number with #.
 * Communication history (e.g. Teams channels, issue comments, shared document)
 
 
+Meeting Minutes
 
 
