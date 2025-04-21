@@ -4,8 +4,8 @@ branch naming: P2-FEAT/BUG-featureName
 link each commits with the corresponding issue number with #.
 
 ## User Stories
-[Sprint 1 User Stories](User Stories/Sprint1-User Stories.md)
-[Sprint 2 User Stories](User Stories/Sprint2-User Stories.md)
+- [Sprint 1 User Stories](https://github.com/StudentsChoiceProject/ChoiceP2/blob/1badaeb891bbe151fc710a9f625a8a20ed485db0/User%20Stories/Sprint1-User%20Stories.md)
+- [Sprint 2 User Stories](https://github.com/StudentsChoiceProject/ChoiceP2/blob/1badaeb891bbe151fc710a9f625a8a20ed485db0/User%20Stories/Sprint2-User%20Stories.md)
 
 ## Meeting Minutes
 [Week 7 - Meeting Minutes](https://github.com/StudentsChoiceProject/ChoiceP2/blob/main/Meeting%20Minutes/Week%207%20-%20Meeting%20Minutes.md)
