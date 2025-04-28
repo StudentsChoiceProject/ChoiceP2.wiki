@@ -13,6 +13,6 @@ link each commits with the corresponding issue number with `#`.
 ## Meeting Minutes
 
 - [Week 7 - Meeting Minutes](https://github.com/StudentsChoiceProject/ChoiceP2/blob/main/Meeting%20Minutes/Week%207%20-%20Meeting%20Minutes.md)
-
+- [Week 8 - Meeting Minutes](https://github.com/StudentsChoiceProject/ChoiceP2/blob/7c359ebe82cb8e1e0c8da00f49474e4760f46824/Meeting%20Minutes/Week%208%20-%20Meeting%20Minutes.md)
 
 
